@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>gigika</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+<style>
+:root {
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  --bg: #fff7fb;
+  --glow1: #ffd1e8;
+  --glow2: #e3d4ff;
+  --a: #ff4fa3;
+  --b: #9b6bff;
+  --c: #ff9ac8;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #120a14;
+    --glow1: #4a1238;
+    --glow2: #2a1a5c;
+    --a: #ff6fb5;
+    --b: #b79bff;
+    --c: #ffb3d9;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #120a14;
+  --glow1: #4a1238;
+  --glow2: #2a1a5c;
+  --a: #ff6fb5;
+  --b: #b79bff;
+  --c: #ffb3d9;
+}
+html, body { height: 100%; margin: 0; }
+body {
+  background:
+    radial-gradient(60vmax 60vmax at 20% 25%, var(--glow1), transparent 60%),
+    radial-gradient(60vmax 60vmax at 80% 75%, var(--glow2), transparent 60%),
+    var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+h1 {
+  margin: 0;
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(3.5rem, 22vw, 11rem);
+  letter-spacing: -0.02em;
+  line-height: 1;
+  padding: 0 0.1em 0.12em;
+  background: linear-gradient(110deg, var(--a), var(--b), var(--c), var(--a));
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: flow 8s ease-in-out infinite, rise 1.6s ease-out both;
+}
+@keyframes flow { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); filter: blur(8px); } to { opacity: 1; transform: none; filter: none; } }
+@media (prefers-reduced-motion: reduce) { h1 { animation: none; } }
+</style>
+</head>
+<body>
+<h1>gigika</h1>
+</body>
+</html>
