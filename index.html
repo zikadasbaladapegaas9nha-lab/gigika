@@ -84,6 +84,11 @@ p {
   animation: rise 1.6s ease-out 0.9s both, beat 1.4s ease-in-out 2.5s infinite;
   filter: drop-shadow(0 6px 18px var(--a));
 }
+p.sub {
+  font-size: clamp(1.1rem, 4.5vw, 1.8rem);
+  color: var(--a);
+  animation: rise 1.6s ease-out 0.7s both;
+}
 @keyframes beat { 0%, 100% { transform: scale(1); } 15% { transform: scale(1.18); } 30% { transform: scale(1); } 45% { transform: scale(1.12); } 60% { transform: scale(1); } }
 @media (prefers-reduced-motion: reduce) { h1, p, .heart { animation: none; } }
 </style>
@@ -91,6 +96,7 @@ p {
 <body>
 <h1>gigika</h1>
 <p>eu te amo</p>
+<p class="sub">mil milhões</p>
 <svg class="heart" viewBox="0 0 32 29" role="img" aria-label="coração">
   <defs>
     <linearGradient id="hg" x1="0" y1="0" x2="1" y2="1">
